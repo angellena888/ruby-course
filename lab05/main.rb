@@ -7,7 +7,7 @@ $stdin.set_encoding(Encoding::UTF_8)
 
 DATA_FILE = File.join(__dir__, "expenses.json")
 
-# ---------- Допоміжні методи ----------
+# Допоміжні методи
 
 # Запитує рядок у користувача
 def ask(prompt)
@@ -55,7 +55,7 @@ def show_table(expenses)
   end
 end
 
-# ---------- Дії меню ----------
+# Дії меню
 
 def add_expense(tracker)
   date = Expense.check_date(ask("Дата (YYYY-MM-DD): "))
@@ -193,7 +193,7 @@ end
 
 def show_main_menu
   puts
-  puts "=== ExpenseTracker ==="
+  puts "ExpenseTracker"
   puts "1 - Додати витрату"
   puts "2 - Переглянути всі витрати"
   puts "3 - Фільтрація за категорією та періодом"
@@ -203,7 +203,7 @@ def show_main_menu
   puts "0 - Вихід"
 end
 
-# ---------- Головна програма ----------
+# Головна програма
 
 tracker = ExpenseTracker.new(DATA_FILE)
 

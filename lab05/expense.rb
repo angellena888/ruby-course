@@ -18,7 +18,7 @@ class Expense
     @description = description
   end
 
-  # ---------- Перевірки ----------
+  # Перевірки
   # Кожна перевірка повертає правильне значення або викликає ExpenseError
 
   def self.check_id(value)
